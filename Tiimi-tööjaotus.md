@@ -1,5 +1,5 @@
 # Tiimiliikmed
-Karolin Konrad
+Karolin Konrad,
 Indrek Lõbus
 
 # Tööjaotus

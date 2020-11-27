@@ -1,2 +1,2 @@
-# Mis on Kunst?
-Mis on kunst?
+Lehekülje tutvustus:
+Mis on kunst? Mille poolest erinevad need asjad, mis on kunstiteosed, asjadest, mis kunstiteosed ei ole? Mille poolest erineb Duchamp'i _Purskkaev_ tavalisest urinaalist WCs või Warholi _Brillo karp_ nõudepesuvahendi pakist poeriiulil? Miks on Kandinsky "Kompositsioon VII" galeriis eksponeeritud, aga mitte tema värvidesegamise alus? Meie lehekülg annab lühikese ülevaate sellest küsimusest ja tutvustab mõnd tuntumat kunsti definitsiooni ja nende probleeme. Lisaks esitame omalt poolt ühe uue ...  
